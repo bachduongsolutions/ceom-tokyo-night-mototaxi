@@ -47,7 +47,7 @@ garage:
 facts:
   title: "Good to know"
   rows:
-    - ["Price", "Free to play, with optional video ads for extra rewards"]
+    - ["Price", "Free to play, with ads between runs and optional ads for extra rewards"]
     - ["Players", "One player, or up to four online"]
     - ["Offline", "Levels work without a connection; matches and rankings need one"]
     - ["Age", "For players aged 13 and older"]

@@ -1,7 +1,7 @@
 ---
 title: "Terms of Use"
-date: 2026-12-30
-effective: "December 30, 2026"
+date: 2026-12-31
+effective: "December 31, 2026"
 description: "The rules for playing CEOM: Tokyo Night Mototaxi."
 ---
 
@@ -36,7 +36,7 @@ These functions need an internet connection, and your provider may charge for th
 
 Coins, fares, bikes, upgrades and other items exist only in the game. They have no value in real money and cannot be paid out, sold or exchanged. They are saved on your phone and, if you are signed in to Google Play Games, also on our server. Without that copy they are lost if you delete the game or its data.
 
-Watching video ads is optional. Ads come from Google AdMob, and the advertisers are responsible for what they offer. The game currently sells nothing for real money. If that changes, we will update these terms, and the payment and refund rules of Google Play or the App Store will apply as well.
+Watching ads for a reward is optional. Other ads can appear between two runs. Ads come from Google AdMob, and the advertisers are responsible for what they offer. The game currently sells nothing for real money. If that changes, we will update these terms, and the payment and refund rules of Google Play or the App Store will apply as well.
 
 ## It is only a game
 

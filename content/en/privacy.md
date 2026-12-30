@@ -1,7 +1,7 @@
 ---
 title: "Privacy Policy"
-date: 2026-12-30
-effective: "December 30, 2026"
+date: 2026-12-31
+effective: "December 31, 2026"
 description: "What data CEOM: Tokyo Night Mototaxi uses, who receives it, and how to have it deleted."
 ---
 
@@ -46,7 +46,7 @@ On Android the game signs in with your Google Play Games profile if you have one
 
 ## Ads
 
-Ads come from Google AdMob. You start every video ad yourself, in return for a reward. Where the law requires it, the game asks for your consent first, and you can change your choice at any time in the game under **Settings > AD PRIVACY**. You can also limit personalised ads or delete the advertising ID in the settings of your phone.
+Ads come from Google AdMob. Some ads you start yourself, in return for a reward. Others can appear between two runs. Where the law requires it, the game asks for your consent first, and you can change your choice at any time in the game under **Settings > AD PRIVACY**. You can also limit personalised ads or delete the advertising ID in the settings of your phone.
 
 ## Companies that work with us
 
