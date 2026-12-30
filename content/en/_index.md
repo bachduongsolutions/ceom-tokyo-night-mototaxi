@@ -5,39 +5,45 @@ heroAlt: "A rider with four party guests on one small motorbike in a wet, neon-l
 line: "One small motorbike, a whole party on the back, and everyone wants to go to karaoke."
 soon: "Coming soon to Android and iPhone"
 trailer:
-  title: "Friday night in Tokyo"
-  text: "Pick up party guests along the neon streets, stack them behind you and weave through taxis, buses and roadworks. The more people ride along, the bigger the fare."
+  title: "Watch the trailer"
+  text: "Half a minute of neon, nitro and very little legroom."
   alt: "Trailer with scenes from the game, 33 seconds, without sound"
+aboard: "Passenger aboard!"
 stops:
   - img: pick
-    left: "667 m to karaoke"
     title: "Pull them up as you ride"
-    text: "Ride close to people who wave and pull them onto the seat by the hand. A full bike multiplies your fare."
-    alt: "Game screen: the rider reaches a waiting passenger at the side of the road"
+    text: "Ride close to people who wave and pull them onto the seat by the hand. Every one of them raises your fare."
+    alt: "Gameplay: the rider pulls a waiting passenger onto the moving bike"
   - img: nitro
-    left: "532 m to karaoke"
     title: "Find the gap, hit the nitro"
     text: "Swipe to change lanes, duck under barriers and jump over potholes. When the road opens up, let the nitro go."
-    alt: "Game screen: the bike with a nitro flame rides along a line of yen coins"
+    alt: "Gameplay: the bike passes a roadblock and speeds up with nitro"
   - img: police
-    left: "398 m to karaoke"
     title: "Shake off the police"
     text: "A bike this full gets noticed. Traffic police follow, overtake and cut you off, so keep your nerve."
-    alt: "Game screen: a police motorbike right behind the fully loaded bike"
+    alt: "Gameplay: a police motorbike chases the loaded bike"
   - img: karaoke
-    left: "1 m to karaoke"
-    title: "Everybody off!"
-    text: "Drop the whole party at the karaoke house, collect the fare and head out for the next round."
-    alt: "Game screen: the passengers cheer in front of the neon karaoke house"
-more:
-  - img: match
-    title: "Last one riding wins"
-    text: "Up to four riders share one road online. Take the best passengers, push past your rivals and lift the trophy. Computer riders fill free places."
-    alt: "Game screen: an online match with rivals and a police motorbike"
-  - img: garage
-    title: "Five bikes to ride"
-    text: "From a retro classic to a four-metre bike with room for eight passengers, with upgrades for seats, handling and more."
-    alt: "Game screen: the four-metre bike in the neon garage"
+    title: "One more, then karaoke"
+    text: "Four passengers, one seat, times four on the fare. The neon sign is just ahead."
+    alt: "Gameplay: the full bike reaches the green drop-off zone at the karaoke house"
+finale:
+  title: "Everybody off!"
+  text: "Drop the whole party at the karaoke house, collect the fare and head out for the next round."
+  alt: "Passengers and rider celebrate on the red carpet in front of a neon karaoke house"
+online:
+  title: "Last one riding wins"
+  text: "Up to four riders share one road online. Take the best passengers, push past your rivals and lift the trophy. Computer riders fill free places."
+  alt: "Gameplay: an online match on a wide street"
+  altWin: "Gameplay: the winner celebrates with the trophy"
+garage:
+  title: "Five bikes to ride"
+  text: "Earn them, upgrade them, and fill every seat."
+  bikes:
+    - {img: starter, w: 1150, name: "Starter Bike", seats: "4 passengers", perk: "Yours from the first ride"}
+    - {img: retro, w: 1140, name: "Retro Ride", seats: "4 passengers", perk: "10% faster lane change"}
+    - {img: scooter, w: 1124, name: "Sport Scooter", seats: "4 passengers", perk: "+15% coins"}
+    - {img: cruiser, w: 1234, name: "VIP Cruiser", seats: "4 passengers", perk: "1 free shield per level"}
+    - {img: long, w: 2330, name: "4-Meter Bike", seats: "8 passengers", perk: "+50% fares"}
 facts:
   title: "Good to know"
   rows:

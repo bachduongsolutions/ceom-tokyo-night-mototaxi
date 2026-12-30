@@ -17,9 +17,10 @@
 <link rel="icon" href="{{ "img/icon.png" | relURL }}" type="image/png">
 <link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
 <link rel="preload" href="{{ "fonts/roboto-condensed-bold.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+{{ if .IsHome }}<script>(function(d){try{var m=localStorage.motion}catch(e){}if(m?m=="on":!matchMedia("(prefers-reduced-motion: reduce)").matches)d.classList.add("moving")})(document.documentElement)</script>{{ end }}
 <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
 </head>
-<body>
+<body{{ if .IsHome }} class="front"{{ end }}>
 <a class="skip" href="#main">{{ T "skip" }}</a>
 <header class="top">
 <a class="name" href="{{ .Site.Home.RelPermalink }}">CEOM</a>
@@ -34,5 +35,6 @@
 <p><a href="{{ .Site.Params.studioURL }}">{{ .Site.Params.studio }}</a></p>
 <p><a href="{{ "privacy/" | relLangURL }}">{{ T "privacy" }}</a> <a href="{{ "terms/" | relLangURL }}">{{ T "terms" }}</a> <a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></p>
 </footer>
+{{ if .IsHome }}<button class="motion" type="button" hidden data-pause="{{ T "pause" }}" data-play="{{ T "play" }}"></button>{{ end }}
 </body>
 </html>

@@ -1,36 +1,69 @@
 {{ define "main" }}
 {{ $p := .Params }}
-<section class="hero">
-<img class="art" src="{{ "img/hero.webp" | relURL }}" width="2048" height="1000" alt="{{ $p.heroAlt }}" fetchpriority="high">
+{{ $img := "img/" | relURL }}{{ $vid := "video/" | relURL }}
+<section class="hero" aria-label="{{ .Site.Title }}">
+<div class="scene" role="img" aria-label="{{ $p.heroAlt }}">
+{{ range slice "bg" "police" "bike" }}<picture class="layer {{ . }}"><source media="(max-aspect-ratio: 1/1)" srcset="{{ $img }}hero-m-{{ . }}.webp"><img src="{{ $img }}hero-{{ . }}.webp" alt="" {{ if ne . "police" }}fetchpriority="high"{{ end }}></picture>
+{{ end }}<i class="siren"></i>
+</div>
+<canvas class="rain" aria-hidden="true"></canvas>
 <div class="intro">
-<h1><img src="{{ "img/logo.webp" | relURL }}" width="1000" height="637" alt="{{ .Site.Title }}"></h1>
+<h1><img src="{{ $img }}logo.webp" width="1000" height="637" alt="{{ .Site.Title }}"></h1>
 <p class="line">{{ $p.line }}</p>
 <p class="soon">{{ $p.soon }}</p>
 </div>
 </section>
 
-<section class="trailer">
-<div class="words"><h2>{{ $p.trailer.title }}</h2><p>{{ $p.trailer.text }}</p></div>
-<video controls playsinline muted preload="none" width="1280" height="720" poster="{{ "img/poster.webp" | relURL }}" src="{{ printf "video/trailer-%s.mp4" .Site.Language.Lang | relURL }}" aria-label="{{ $p.trailer.alt }}"></video>
+<section class="ride" style="--stops:{{ len $p.stops }}">
+<div class="stage">
+<div class="world" aria-hidden="true">
+<div class="strip" data-ratio="3.2125"></div><div class="strip mirror"></div><div class="road"></div><div class="dash"></div>
+<div class="lines"></div>
+<div class="rider"><div class="bob">
+<img class="wheel rear" src="{{ $img }}wheel-rear.webp" alt=""><img class="wheel front" src="{{ $img }}wheel-front.webp" alt="">
+{{ range seq 0 4 }}<img class="crew{{ if eq . 0 }} on{{ end }}" src="{{ $img }}ride-{{ . }}.webp" width="1000" height="926" alt="">{{ end }}
+</div><i class="beam"></i><i class="shade"></i><b class="shout">{{ $p.aboard }}</b></div>
+<i class="alarm"></i>
+</div>
+<div class="hud" aria-hidden="true"><div class="bar"><i></i></div><p class="dist"><b>700</b> m</p><p class="fare">¥<b>0</b></p><p class="seats"><b>0</b>/4 <em>×1</em></p></div>
+{{ range $i, $s := $p.stops }}<article class="stop{{ if eq $i 0 }} on{{ end }}">
+<div class="words"><h2>{{ .title }}</h2><p>{{ .text }}</p></div>
+<video class="clip" muted loop playsinline preload="none" width="540" height="960" poster="{{ $img }}{{ .img }}-first.webp" src="{{ $vid }}{{ .img }}.mp4" aria-label="{{ .alt }}"></video>
+</article>
+{{ end }}</div>
 </section>
 
-<section class="road">
-{{ range $p.stops }}<article class="stop">
-<img src="{{ printf "img/%s.webp" .img | relURL }}" width="720" height="1280" alt="{{ .alt }}" loading="lazy">
-<div class="words"><p class="left">{{ .left }}</p><h2>{{ .title }}</h2><p>{{ .text }}</p></div>
-</article>
-{{ end }}</section>
+<section class="finale">
+<div class="scene" role="img" aria-label="{{ $p.finale.alt }}"><img class="layer bg" src="{{ $img }}finale-bg.webp" alt="" loading="lazy"><img class="layer crowd" src="{{ $img }}finale-crowd.webp" alt="" loading="lazy"></div>
+<canvas class="confetti" aria-hidden="true"></canvas>
+<div class="words"><h2>{{ $p.finale.title }}</h2><p>{{ $p.finale.text }}</p></div>
+</section>
 
-<section class="more">
-{{ range $p.more }}<article>
-<img src="{{ printf "img/%s.webp" .img | relURL }}" width="720" height="1280" alt="{{ .alt }}" loading="lazy">
-<div class="words"><h2>{{ .title }}</h2><p>{{ .text }}</p></div>
-</article>
-{{ end }}</section>
+<section class="online">
+<div class="words show"><h2>{{ $p.online.title }}</h2><p>{{ $p.online.text }}</p></div>
+<div class="screens">
+<video class="clip big" muted loop playsinline preload="none" width="1120" height="630" poster="{{ $img }}match-first.webp" src="{{ $vid }}match.mp4" aria-label="{{ $p.online.alt }}"></video>
+<video class="clip small" muted loop playsinline preload="none" width="1120" height="630" poster="{{ $img }}win-first.webp" src="{{ $vid }}win.mp4" aria-label="{{ $p.online.altWin }}"></video>
+</div>
+</section>
+
+<section class="garage">
+<div class="words show"><h2>{{ $p.garage.title }}</h2><p>{{ $p.garage.text }}</p></div>
+<div class="floor">
+{{ range $i, $b := $p.garage.bikes }}<figure class="model{{ if eq $i 0 }} on{{ end }}" id="bike-{{ .img }}"><img src="{{ $img }}bike-{{ .img }}.webp" width="{{ .w }}" height="750" style="--w:{{ .w }}" alt="" loading="lazy"><figcaption><b lang="en">{{ .name }}</b><span>{{ .seats }}</span><span>{{ .perk }}</span></figcaption></figure>
+{{ end }}</div>
+<div class="pick">{{ range $i, $b := $p.garage.bikes }}<button type="button" aria-controls="bike-{{ .img }}" aria-pressed="{{ eq $i 0 }}" lang="en">{{ .name }}</button>{{ end }}</div>
+</section>
+
+<section class="trailer">
+<div class="words show"><h2>{{ $p.trailer.title }}</h2><p>{{ $p.trailer.text }}</p></div>
+<video controls playsinline muted preload="none" width="1280" height="720" poster="{{ $img }}poster.webp" src="{{ printf "%strailer-%s.mp4" $vid .Site.Language.Lang }}" aria-label="{{ $p.trailer.alt }}"></video>
+</section>
 
 <section class="facts">
-<h2>{{ $p.facts.title }}</h2>
+<h2 class="show">{{ $p.facts.title }}</h2>
 <dl>{{ range $p.facts.rows }}<div><dt>{{ index . 0 }}</dt><dd>{{ index . 1 }}</dd></div>{{ end }}</dl>
 <p class="care">{{ $p.care }}</p>
 </section>
+<script src="{{ "js/home.js" | relURL }}" defer></script>
 {{ end }}
