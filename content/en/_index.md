@@ -43,7 +43,7 @@ garage:
     - {img: retro, w: 1140, name: "Retro Ride", seats: "4 passengers", perk: "10% faster lane change"}
     - {img: scooter, w: 1124, name: "Sport Scooter", seats: "4 passengers", perk: "+15% coins"}
     - {img: cruiser, w: 1234, name: "VIP Cruiser", seats: "4 passengers", perk: "1 free shield per level"}
-    - {img: long, w: 2330, name: "4-Meter Bike", seats: "8 passengers", perk: "+50% fares"}
+    - {img: long, w: 1356, name: "Party Bike", seats: "6 passengers", perk: "+50% fares"}
 facts:
   title: "Good to know"
   rows:

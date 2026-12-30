@@ -43,7 +43,7 @@ garage:
     - {img: retro, w: 1140, name: "Retro Ride", seats: "4人乗せられる", perk: "車線変更が10%速い"}
     - {img: scooter, w: 1124, name: "Sport Scooter", seats: "4人乗せられる", perk: "コイン+15%"}
     - {img: cruiser, w: 1234, name: "VIP Cruiser", seats: "4人乗せられる", perk: "ステージごとにシールド1回無料"}
-    - {img: long, w: 2330, name: "4-Meter Bike", seats: "8人乗せられる", perk: "料金+50%"}
+    - {img: long, w: 1356, name: "Party Bike", seats: "6人乗せられる", perk: "料金+50%"}
 facts:
   title: "ゲームについて"
   rows:
