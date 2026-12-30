@@ -26,7 +26,7 @@ You may not:
 
 Other players see your rider name. It must not be offensive, sexual, hateful or illegal, must not pretend to be someone else, and should not contain personal data. We may refuse or remove a name.
 
-To report a name, write to [bachduongsolutions+ceom@gmail.com](mailto:bachduongsolutions+ceom@gmail.com?subject=Report%20a%20name) with the name and where you saw it.
+To report a name, write to [bachduongsolutions+ceomtokyonight@gmail.com](mailto:bachduongsolutions+ceomtokyonight@gmail.com?subject=Report%20a%20name) with the name and where you saw it.
 
 ## Online matches and ranking
 
@@ -58,4 +58,4 @@ The rules of the store you got the game from also apply. If you got it from the 
 
 We may change these terms and will publish the new version here with a new date. If you keep playing after that date, the new version applies.
 
-Questions: [bachduongsolutions+ceom@gmail.com](mailto:bachduongsolutions+ceom@gmail.com)
+Questions: [bachduongsolutions+ceomtokyonight@gmail.com](mailto:bachduongsolutions+ceomtokyonight@gmail.com)

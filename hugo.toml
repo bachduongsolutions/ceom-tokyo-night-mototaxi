@@ -5,7 +5,7 @@ disableKinds = ["taxonomy", "term", "rss"]
 enableRobotsTXT = true
 
 [params]
-email = "bachduongsolutions+ceom@gmail.com"
+email = "bachduongsolutions+ceomtokyonight@gmail.com"
 studio = "Bach Duong Solutions (PineTree Studio)"
 studioURL = "https://bachduongsolutions.github.io/"
 

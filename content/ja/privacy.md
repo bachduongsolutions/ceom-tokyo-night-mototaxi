@@ -5,7 +5,7 @@ effective: "2026年12月30日"
 description: "「CEOM グエンさん 東京ナイトバイクタクシー」が扱うデータ、その送信先、削除の方法について。"
 ---
 
-本ポリシーは、モバイルゲーム「**CEOM グエンさん 東京ナイトバイクタクシー**」（英語名 CEOM: Tokyo Night Mototaxi、`com.pinetreestudio.tokyonightmototaxi`、以下「本ゲーム」）と本ウェブサイトに適用されます。開発者は **Bach Duong Solutions（PineTree Studio）**（以下「当方」）です。お問い合わせ：[bachduongsolutions+ceom@gmail.com](mailto:bachduongsolutions+ceom@gmail.com)
+本ポリシーは、モバイルゲーム「**CEOM グエンさん 東京ナイトバイクタクシー**」（英語名 CEOM: Tokyo Night Mototaxi、`com.pinetreestudio.tokyonightmototaxi`、以下「本ゲーム」）と本ウェブサイトに適用されます。開発者は **Bach Duong Solutions（PineTree Studio）**（以下「当方」）です。お問い合わせ：[bachduongsolutions+ceomtokyonight@gmail.com](mailto:bachduongsolutions+ceomtokyonight@gmail.com)
 
 本ページは英語版の翻訳です。内容に違いがある場合は、法令で認められる範囲で[英語版](../../privacy/)を優先します。
 
@@ -54,7 +54,7 @@ description: "「CEOM グエンさん 東京ナイトバイクタクシー」が
 
 **端末のデータ：** 本ゲームをアンインストールするか、アプリのデータを消去してください。進行状況と、ライダー名の持ち主であることを示す鍵が消えます。サーバーの登録は消えないため、そちらの削除も希望する場合は、先にご連絡ください。
 
-**サーバーのデータ：** 件名を「Delete my CEOM data」として、[bachduongsolutions+ceom@gmail.com](mailto:bachduongsolutions+ceom@gmail.com?subject=Delete%20my%20CEOM%20data) へ、ライダー名と、ランキングを利用した場合はそこに表示されるプレイヤー名をお送りください。ご本人の登録か確認するため、質問をすることがあります。30日以内に削除し、完了をお知らせします。いただいたメールは、ご依頼への対応にのみ使用します。
+**サーバーのデータ：** 件名を「Delete my CEOM data」として、[bachduongsolutions+ceomtokyonight@gmail.com](mailto:bachduongsolutions+ceomtokyonight@gmail.com?subject=Delete%20my%20CEOM%20data) へ、ライダー名と、ランキングを利用した場合はそこに表示されるプレイヤー名をお送りください。ご本人の登録か確認するため、質問をすることがあります。30日以内に削除し、完了をお知らせします。いただいたメールは、ご依頼への対応にのみ使用します。
 
 広告のためにGoogleが保有するデータについては、端末とGoogleアカウントの設定をご利用ください。
 

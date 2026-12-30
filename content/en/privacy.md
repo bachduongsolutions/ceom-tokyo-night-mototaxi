@@ -5,7 +5,7 @@ effective: "December 30, 2026"
 description: "What data CEOM: Tokyo Night Mototaxi uses, who receives it, and how to have it deleted."
 ---
 
-This policy covers the mobile game **CEOM: Tokyo Night Mototaxi** (`com.pinetreestudio.tokyonightmototaxi`), "the game", and this website. The developer is **Bach Duong Solutions (PineTree Studio)**, "we". Write to us at [bachduongsolutions+ceom@gmail.com](mailto:bachduongsolutions+ceom@gmail.com).
+This policy covers the mobile game **CEOM: Tokyo Night Mototaxi** (`com.pinetreestudio.tokyonightmototaxi`), "the game", and this website. The developer is **Bach Duong Solutions (PineTree Studio)**, "we". Write to us at [bachduongsolutions+ceomtokyonight@gmail.com](mailto:bachduongsolutions+ceomtokyonight@gmail.com).
 
 ## In short
 
@@ -52,7 +52,7 @@ Their servers can be in other countries, including the United States.
 
 **On your phone:** uninstall the game or clear its data. This removes your progress and the key that proves a rider name is yours. It does not remove the entries on the servers, so write to us first if you want those deleted as well.
 
-**On the servers:** send an email to [bachduongsolutions+ceom@gmail.com](mailto:bachduongsolutions+ceom@gmail.com?subject=Delete%20my%20CEOM%20data) with the subject "Delete my CEOM data", your rider name and, if you used the ranking, the player name shown there. We may ask a question to make sure the entries are yours. We delete them within 30 days and tell you when it is done. We use your email only to handle the request.
+**On the servers:** send an email to [bachduongsolutions+ceomtokyonight@gmail.com](mailto:bachduongsolutions+ceomtokyonight@gmail.com?subject=Delete%20my%20CEOM%20data) with the subject "Delete my CEOM data", your rider name and, if you used the ranking, the player name shown there. We may ask a question to make sure the entries are yours. We delete them within 30 days and tell you when it is done. We use your email only to handle the request.
 
 For data held by Google for ads, use the settings of your phone and of your Google account.
 

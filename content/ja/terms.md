@@ -28,7 +28,7 @@ description: "「CEOM グエンさん 東京ナイトバイクタクシー」の
 
 ライダー名はほかのプレイヤーに表示されます。不快な表現、性的な表現、差別的または違法な内容、他人へのなりすましは禁止します。個人情報は含めないでください。当方は、名前を拒否または削除することがあります。
 
-不適切な名前を見つけたときは、その名前と見た場所を [bachduongsolutions+ceom@gmail.com](mailto:bachduongsolutions+ceom@gmail.com?subject=Report%20a%20name) へお知らせください。
+不適切な名前を見つけたときは、その名前と見た場所を [bachduongsolutions+ceomtokyonight@gmail.com](mailto:bachduongsolutions+ceomtokyonight@gmail.com?subject=Report%20a%20name) へお知らせください。
 
 ## オンライン対戦とランキング
 
@@ -60,4 +60,4 @@ description: "「CEOM グエンさん 東京ナイトバイクタクシー」の
 
 本規約を変更するときは、新しい日付とともに本ページで公開します。その日付のあともプレイを続けた場合、新しい規約が適用されます。
 
-お問い合わせ：[bachduongsolutions+ceom@gmail.com](mailto:bachduongsolutions+ceom@gmail.com)
+お問い合わせ：[bachduongsolutions+ceomtokyonight@gmail.com](mailto:bachduongsolutions+ceomtokyonight@gmail.com)
