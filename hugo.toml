@@ -1,4 +1,5 @@
 baseURL = "https://bachduongsolutions.github.io/ceom-tokyo-night-mototaxi/"
+buildFuture = true # the date of a page can be tomorrow for the build server, which runs on UTC
 title = "CEOM: Tokyo Night Mototaxi"
 defaultContentLanguage = "en"
 disableKinds = ["taxonomy", "term", "rss"]
