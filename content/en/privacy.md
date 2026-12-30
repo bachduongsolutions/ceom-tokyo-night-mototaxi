@@ -24,6 +24,7 @@ This policy covers the mobile game **CEOM: Tokyo Night Mototaxi** (`com.pinetree
 | The rider name and avatar you choose, a scrambled form (hash) of a random key made on your phone, and the time the entry was made and last used | Our match server, run on Cloudflare | To run matches and to keep your name yours | Until you ask us to delete it |
 | If you are signed in to Google Play Games: a scrambled form (hash) of your player ID, your gamer name, the address of your profile picture, your progress (coins, scores, levels, bikes, upgrades, items and purchases as they stand in the game) and the times of first and last use | Our server, run on Cloudflare | To show your profile to you, and to bring your progress to another phone | Until you delete it in the game or ask us to |
 | Your Google Play Games player ID, gamer name and picture, a one-time sign-in code, and analytics and diagnostics of the sign-in software | Google Play Games | To sign you in | Under Google's rules |
+| A usage log, linked to your rider name or your saved profile: when you looked for a match, how long you waited, when the match began and ended and when you left it, and on which days you signed in and how often progress was saved | Our server, run on Cloudflare | To see how much the game is used and to improve it | 180 days. Daily totals that name nobody are kept longer. |
 | Your internet (IP) address | Our match server, run on Cloudflare | To connect you and to prevent abuse. When you choose a new name, a hash of the address is stored to limit how many names can be taken in an hour. | The hash is removed with the next new name after that hour. Technical logs at Cloudflare are kept for a short time under its rules. |
 | Your internet (IP) address | Connection helpers (STUN servers) of Cloudflare and Google, and the other players in your match | To connect the phones directly | We do not store it |
 | A random player ID, a generated player name, your scores and your internet (IP) address | Unity (Authentication and Leaderboards) | To show the ranking | Until you ask us to delete it; otherwise under Unity's rules |
@@ -60,7 +61,7 @@ Their servers can be in other countries, including the United States.
 
 **On your phone:** uninstall the game or clear its data. This removes your progress and the key that proves a rider name is yours. It does not remove the entries on the servers, so write to us first if you want those deleted as well.
 
-**Your saved progress, in the game:** open **Settings**, tap **CLOUD SAVE: ON** and choose **DELETE**. This removes your profile, progress and rider name from our server at once and turns cloud save off. Progress on the phone stays.
+**Your saved progress, in the game:** open **Settings**, tap **CLOUD SAVE: ON** and choose **DELETE**. This removes your profile, progress, rider name and your link to the usage log from our server at once and turns cloud save off. Progress on the phone stays.
 
 **Everything on the servers:** send an email to [bachduongsolutions+ceomtokyonight@gmail.com](mailto:bachduongsolutions+ceomtokyonight@gmail.com?subject=Delete%20my%20CEOM%20data) with the subject "Delete my CEOM data", your rider name and, if you used the ranking, the player name shown there. We may ask a question to make sure the entries are yours. We delete them within 30 days and tell you when it is done. We use your email only to handle the request.
 
@@ -68,7 +69,7 @@ You can manage or delete your Google Play Games profile in the Play Games settin
 
 ## Your rights
 
-Depending on where you live, you can ask to see, correct, delete or receive your data, or object to its use, and you can complain to your data protection authority. Where the law asks for a legal basis, we use data for matches, rankings and saved progress to provide the game you asked for, data against abuse because we have a legitimate interest in a safe service, and data for personalised ads with your consent.
+Depending on where you live, you can ask to see, correct, delete or receive your data, or object to its use, and you can complain to your data protection authority. Where the law asks for a legal basis, we use data for matches, rankings and saved progress to provide the game you asked for, data against abuse and the usage log because we have a legitimate interest in a safe service and a better game, and data for personalised ads with your consent.
 
 ## Children
 
