@@ -1,0 +1,36 @@
+{{ define "main" }}
+{{ $p := .Params }}
+<section class="hero">
+<img class="art" src="{{ "img/hero.webp" | relURL }}" width="2048" height="1000" alt="{{ $p.heroAlt }}" fetchpriority="high">
+<div class="intro">
+<h1><img src="{{ "img/logo.webp" | relURL }}" width="1000" height="637" alt="{{ .Site.Title }}"></h1>
+<p class="line">{{ $p.line }}</p>
+<p class="soon">{{ $p.soon }}</p>
+</div>
+</section>
+
+<section class="trailer">
+<div class="words"><h2>{{ $p.trailer.title }}</h2><p>{{ $p.trailer.text }}</p></div>
+<video controls playsinline muted preload="none" width="1280" height="720" poster="{{ "img/poster.webp" | relURL }}" src="{{ printf "video/trailer-%s.mp4" .Site.Language.Lang | relURL }}" aria-label="{{ $p.trailer.alt }}"></video>
+</section>
+
+<section class="road">
+{{ range $p.stops }}<article class="stop">
+<img src="{{ printf "img/%s.webp" .img | relURL }}" width="720" height="1280" alt="{{ .alt }}" loading="lazy">
+<div class="words"><p class="left">{{ .left }}</p><h2>{{ .title }}</h2><p>{{ .text }}</p></div>
+</article>
+{{ end }}</section>
+
+<section class="more">
+{{ range $p.more }}<article>
+<img src="{{ printf "img/%s.webp" .img | relURL }}" width="720" height="1280" alt="{{ .alt }}" loading="lazy">
+<div class="words"><h2>{{ .title }}</h2><p>{{ .text }}</p></div>
+</article>
+{{ end }}</section>
+
+<section class="facts">
+<h2>{{ $p.facts.title }}</h2>
+<dl>{{ range $p.facts.rows }}<div><dt>{{ index . 0 }}</dt><dd>{{ index . 1 }}</dd></div>{{ end }}</dl>
+<p class="care">{{ $p.care }}</p>
+</section>
+{{ end }}

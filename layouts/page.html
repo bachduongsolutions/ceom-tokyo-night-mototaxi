@@ -1,0 +1,7 @@
+{{ define "main" }}
+<article class="legal">
+<h1>{{ .Title }}</h1>
+<p class="date">{{ T "updated" }}: <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Params.effective }}</time></p>
+{{ .Content }}
+</article>
+{{ end }}

@@ -1,0 +1,21 @@
+baseURL = "https://bachduongsolutions.github.io/ceom-tokyo-night-mototaxi/"
+title = "CEOM: Tokyo Night Mototaxi"
+defaultContentLanguage = "en"
+disableKinds = ["taxonomy", "term", "rss"]
+enableRobotsTXT = true
+
+[params]
+email = "bachduongsolutions+ceom@gmail.com"
+studio = "Bach Duong Solutions (PineTree Studio)"
+studioURL = "https://bachduongsolutions.github.io/"
+
+[languages.en]
+weight = 1
+contentDir = "content/en"
+[languages.ja]
+weight = 2
+contentDir = "content/ja"
+title = "CEOM グエンさん 東京ナイトバイクタクシー"
+
+[markup.goldmark.renderer]
+unsafe = true
